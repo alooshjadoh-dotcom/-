@@ -1,0 +1,6 @@
+{
+  "name": "beIN Sports Live — بث قنوات بي إن سبورت المباشر",
+  "description": "تطبيق بث مباشر لقنوات كرة القدم بي إن سبورت بجودات متعددة وسرعة عالية مع شعارات وأسماء القنوات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

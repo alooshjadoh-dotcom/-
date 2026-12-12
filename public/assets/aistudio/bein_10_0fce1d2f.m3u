@@ -1,0 +1,31 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="premier_sports" tvg-name="Premier Sports" group-title="Sport",Premier Sports
+http://edge01.cdn.omxx.net/live/en/uk/unit/premier_sports/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein1" tvg-name="beIN SPORTS 1" group-title="Sport",beIN SPORTS 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein2" tvg-name="beIN SPORTS 2" group-title="Sport",beIN SPORTS 2
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein3" tvg-name="beIN SPORTS 3" group-title="Sport",beIN SPORTS 3
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein4" tvg-name="beIN SPORTS 4" group-title="Sport",beIN SPORTS 4
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein5" tvg-name="beIN SPORTS 5" group-title="Sport",beIN SPORTS 5
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein6" tvg-name="beIN SPORTS 6" group-title="Sport",beIN SPORTS 6
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein7" tvg-name="beIN SPORTS 7" group-title="Sport",beIN SPORTS 7
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein8" tvg-name="beIN SPORTS 8" group-title="Sport",beIN SPORTS 8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="bein9" tvg-name="beIN SPORTS 9" group-title="Sport",beIN SPORTS 9
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/tracks-v1a1/mono.ts.m3u8
